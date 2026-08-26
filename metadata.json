@@ -1,0 +1,6 @@
+{
+  "name": "POS Terminal",
+  "description": "Modern offline-first Point of Sale (POS) application with inventory, fast checkout, thermal printing, customer loyalty, reports, shifts, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
